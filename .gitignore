@@ -1,0 +1,9 @@
+bin/
+*.exe
+*.test
+
+.env
+.env.local
+.idea/
+.vscode/
+*.swp
